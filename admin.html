@@ -1,0 +1,32 @@
+<div id="adminPanel" style="display: none;">
+    <h2>Жаңа видео жүктеу</h2>
+    <form id="uploadVideoForm">
+        <input type="text" id="vTitle" placeholder="қорқынышты" required>
+        <input type="file" id="vFile" accept="video/mp4" required>
+        <button type="submit" class="reg-btn">Серверге жүктеу</button>
+    </form>
+    <button onclick="logoutAdmin()" style="margin-top: 20px;">Шығу</button>
+</div>
+
+<script>
+// Видеоны файл ретінде жіберу логикасы
+document.getElementById('uploadVideoForm').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    
+    const formData = new FormData();
+    formData.append('title', document.getElementById('vTitle').value);
+    formData.append('videoFile', document.getElementById('vFile').files[0]);
+
+    const response = await fetch('http://localhost:3000/upload-video', {
+        method: 'POST',
+        body: formData // Файл жібергенде JSON емес, FormData қолданылады
+    });
+
+    if (response.ok) {
+        alert("Видео сәтті жүктелді!");
+        e.target.reset();
+    } else {
+        alert("Жүктеу кезінде қате шықты.");
+    }
+});
+</script>

@@ -1,0 +1,201 @@
+/* Жалпы стильдер */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #141414; /* Күңгірт фон */
+    color: white;
+}
+
+/* Header стильдері */
+header {
+    background-color: #141414;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    gap: 20px;
+}
+
+/* Logo */
+header .logo {
+    font-size: 24px;
+    color: #e50914;
+    font-weight: bold;
+}
+
+/* Навигация */
+header nav a {
+    color: #e5e5e5;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+header nav a:hover {
+    color: #b3b3b3;
+}
+
+/* Іздеу контейнері */
+.search-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.search-container input[type="search"] {
+    background-color: #222;
+    border: 1px solid #555;
+    color: #fff;
+    padding: 10px 35px 10px 15px;
+    border-radius: 25px;
+    outline: none;
+    width: 200px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Hover және focus эффект */
+.search-container input[type="search"]:hover,
+.search-container input[type="search"]:focus {
+    background-color: #333;
+    border-color: #e50914;
+}
+
+/* Іздеу белгішесі */
+.search-container i {
+    position: absolute;
+    right: 12px;
+    color: #aaa;
+    pointer-events: none; /* белгішеге басуды болдырмайды */
+    font-size: 16px;
+}
+
+/* Регистрация батырмасы */
+header .reg-btn {
+    background-color: #e50914;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+header .reg-btn:hover {
+    background-color: #b20710;
+}
+
+/* Іздеу жолағы стилі */
+header input[type="search"] {
+    background-color: #222;           /* қара фон */
+    border: 1px solid #555;           /* жеңіл шекара */
+    color: #fff;                       /* мәтін түсі */
+    padding: 10px 40px 10px 15px;      /* ішкі бос орын (солдан мәтін, оңнан белгіше үшін) */
+    border-radius: 25px;               /* дөңгелек бұрыштар */
+    outline: none;                     /* фокус шекарасын алып тастау */
+    width: 200px;
+    font-size: 14px;
+    transition: 0.3s;
+    background-image: url('search-icon.png'); /* іздеу белгішесі, өз суретіңді қой */
+    background-size: 18px;
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+}
+
+/* Hover эффектісі */
+header input[type="search"]:hover,
+header input[type="search"]:focus {
+    background-color: #333;
+    border-color: #e50914;
+}
+
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+    color: #fff;
+    border: 2px solid #e50914;
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+/* Навигация */
+nav a, header > a {
+    color: #e5e5e5;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover, header > a:hover {
+    color: #b3b3b3;
+}
+
+
+/* Контент және Видео */
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+main {
+    max-width: 1000px;
+    width: 100%;
+    text-align: center;
+}
+
+video {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    background-color: #000;
+}
+/* Footer стильдері */
+footer {
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 30px 15px; /* ішкі бос орын */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px; /* иконалар мен текст арасы */
+}
+.icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* иконалар арасындағы қашықтық */
+    padding: 0; /* padding алып тастадық */
+    width: auto; /* қажет емес */
+    height: auto; /* қажет емес */
+}
+.icons a i {
+    font-size: 28px;
+    color: var(--color);
+    transition: transform 0.3s;
+}
+.icons a i:hover {
+    transform: scale(1.2);
+}
+.reg-btn {
+  background-color: #e50914;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+.reg-btn:hover {
+  background-color: #b20710;
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In / Sign Up</title>
+    <link rel="stylesheet" href="login-style.css">
+</head>
+<body>
+  <div class="main">
+    <input type="checkbox" id="chk" aria-hidden="true">
+
+    <!-- Тіркелу -->
+    <div class="sign-up">
+      <form id="signupForm">
+          <label for="chk" aria-hidden="true">Тіркелу</label>
+          <input type="text" id="newUsername" placeholder="Пайдаланушы аты" required>
+          <input type="email" id="newEmail" placeholder="Email" required>
+          <input type="password" id="newPassword" placeholder="Құпия сөз" required>
+          <button type="submit">Тіркелу</button>
+      </form>
+    </div>
+
+    <!-- Кіру -->
+    <div class="login">
+      <form id="loginForm">
+          <label for="chk" aria-hidden="true">Кіру</label>
+          <input type="text" id="username" placeholder="Пайдаланушы аты" required>
+          <input type="password" id="password" placeholder="Құпия сөз" required>
+          <button type="submit">Кіру</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="logim.js"></script>
+</body>
+</html>
